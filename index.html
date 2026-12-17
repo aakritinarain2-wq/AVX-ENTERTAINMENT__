@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0d">
+<title>AVX ENTERTAINMENT | Global Auditions</title>
+<style>
+:root{--bg:#08090c;--panel:#111319;--silver:#d8dbe2;--muted:#9ba0aa;--line:#343943;--white:#f7f8fa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:5;background:#090a0deF;border-bottom:1px solid #272b33;backdrop-filter:blur(12px)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:.18em;font-size:1.1rem}.brand span{display:block;color:#aeb4bf;font-size:.58rem;letter-spacing:.32em}
+nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;color:#c6cad2;font-size:.88rem}nav a:hover{color:white}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:8px 12px;border-radius:6px}
+.hero{min-height:610px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid #292e37;background:radial-gradient(ellipse at 50% 28%,#303640 0,#151920 27%,#090a0d 68%)}
+.hero:before,.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #c4cad522;transform:rotate(45deg);pointer-events:none}.hero:after{width:340px;height:340px}
+.hero-inner{position:relative;z-index:1;padding:80px 0}.eyebrow{color:#bfc5cf;letter-spacing:.3em;font-size:.72rem;text-transform:uppercase}.hero h1{font-size:clamp(3rem,9vw,6.8rem);line-height:.98;letter-spacing:.08em;margin:22px 0 14px;text-shadow:0 8px 36px #cbd1df33}.hero h1 span{display:block;color:#aeb4c0;font-size:.34em;letter-spacing:.38em;margin-top:22px}.hero p{max-width:590px;margin:24px auto;color:#c2c6ce}.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;text-decoration:none;border:1px solid #d4d8e0;padding:12px 21px;border-radius:3px;font-weight:700;letter-spacing:.08em;font-size:.78rem;text-transform:uppercase;cursor:pointer}.btn.primary{background:linear-gradient(120deg,#f0f1f4,#9da4af);color:#090a0d}.btn.secondary{color:#eef0f4;background:#111319}
+section{padding:78px 0}.section-kicker{color:#aeb4bf;text-transform:uppercase;letter-spacing:.25em;font-size:.7rem}.section-title{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:10px 0 18px;letter-spacing:.04em}.lead{color:#b5bac4;max-width:700px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.card{background:linear-gradient(145deg,#171b22,#0e1015);border:1px solid #303641;padding:25px;min-height:190px}.card .num{color:#aeb4bf;letter-spacing:.2em;font-size:.72rem}.card h3{letter-spacing:.1em}.card p{color:#aeb4bf;font-size:.93rem}
+.notice{border:1px solid #515965;background:#11151b;padding:18px 20px;color:#c7ccd5;margin-top:25px;font-size:.9rem}
+.audition{background:linear-gradient(180deg,#0c0e12,#101319);border-top:1px solid #292e37;border-bottom:1px solid #292e37}
+.form-shell{max-width:760px;margin:32px auto 0;background:#11141a;border:1px solid #3b424d;padding:clamp(20px,4vw,38px)}
+form{display:grid;gap:18px}.field{display:grid;gap:7px}.field label{font-size:.82rem;color:#e1e4e9;font-weight:700;letter-spacing:.04em}.field small{color:#9da4af}.field input,.field select,.field textarea{width:100%;background:#090b0f;color:#f7f8fa;border:1px solid #444b56;border-radius:3px;padding:12px;font:inherit}.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid #aeb7c5;outline-offset:1px}.field textarea{min-height:110px;resize:vertical}.checks{display:flex;gap:15px;flex-wrap:wrap}.checks label{font-weight:400;letter-spacing:0}.checks input{width:auto}.form-note{font-size:.83rem;color:#aeb4bf}.status{min-height:24px;color:#e4e7ec;font-size:.9rem}.footer{padding:35px 0;color:#9299a5;font-size:.8rem;border-top:1px solid #2b3038}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){nav{display:none;position:absolute;top:70px;left:0;right:0;background:#0c0e12;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.cards{grid-template-columns:1fr}.hero{min-height:560px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="wrap nav" id="nav">
+  <a class="brand" href="#home" style="text-decoration:none">AVX<span>ENTERTAINMENT</span></a>
+  <button class="menu" id="menu" aria-label="Toggle menu">MENU</button>
+  <nav><a href="#about">ABOUT</a><a href="#auditions">AUDITIONS</a><a href="#categories">CATEGORIES</a><a href="#safety">SAFETY</a></nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-inner wrap">
+  <div class="eyebrow">Independent online talent project • Worldwide</div>
+  <h1>AVX<span>ENTERTAINMENT</span></h1>
+  <p>YOUR TALENT. YOUR MOMENT. YOUR STAGE.<br>Discover a space for emerging solo performers and future group projects.</p>
+  <div class="actions"><a class="btn primary" href="#auditions">Explore Auditions</a><a class="btn secondary" href="#about">Discover AVX</a></div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap">
+  <div class="section-kicker">01 / About us</div><h2 class="section-title">A NEW STAGE<br>FOR NEW TALENT.</h2>
+  <p class="lead">AVX ENTERTAINMENT is an independent online talent project created to explore performance, creativity and collaboration. We welcome applicants of all genders, ages 10–17, from around the world.</p>
+  <div class="notice"><strong>Transparent project status:</strong> AVX is an independent project, not an established Korean entertainment agency, talent agency or label. Applying does not guarantee selection, training, representation or a debut opportunity.</div>
+ </div>
+</section>
+<section id="categories">
+ <div class="wrap">
+  <div class="section-kicker">02 / Recruitment</div><h2 class="section-title">FIND YOUR LANE.</h2>
+  <p class="lead">Apply as an individual performer or express interest in a future group project.</p>
+  <div class="cards">
+   <article class="card"><div class="num">01 / SOLO</div><h3>SOLO ARTISTS</h3><p>For individual singers, rappers, dancers and versatile performers developing their own artistic identity.</p></article>
+   <article class="card"><div class="num">02 / GROUPS</div><h3>GROUP PERFORMERS</h3><p>For performers interested in collaborating on future online group projects.</p></article>
+   <article class="card"><div class="num">03 / TALENT</div><h3>ALL-ROUNDERS</h3><p>Showcase one or more skills across vocal, rap and dance performance.</p></article>
+  </div>
+ </div>
+</section>
+<section class="audition" id="auditions">
+ <div class="wrap">
+  <div class="section-kicker">03 / Applications</div><h2 class="section-title">GLOBAL AUDITION<br>APPLICATION</h2>
+  <p class="lead">Use this private on-device form to prepare an application summary. It does not upload or send your information anywhere.</p>
+  <div class="form-shell">
+   <form id="application">
+    <div class="field"><label for="stage">Stage name or preferred name *</label><input id="stage" maxlength="40" required autocomplete="nickname" placeholder="Your preferred name"></div>
+    <div class="field"><label for="age">Age group *</label><select id="age" required><option value="">Select age group</option><option>10–12</option><option>13–15</option><option>16–17</option></select></div>
+    <div class="field"><label for="country">Country *</label><input id="country" maxlength="60" required placeholder="Your country"></div>
+    <div class="field"><label>Application type *</label><div class="checks"><label><input type="radio" name="type" value="Solo artist" required> Solo artist</label><label><input type="radio" name="type" value="Group performer"> Group performer</label></div></div>
+    <div class="field"><label>Performance category *</label><div class="checks"><label><input type="checkbox" name="talent" value="Vocal"> Vocal</label><label><input type="checkbox" name="talent" value="Rap"> Rap</label><label><input type="checkbox" name="talent" value="Dance"> Dance</label><label><input type="checkbox" name="talent" value="All-rounder"> All-rounder</label></div></div>
+    <div class="field"><label for="experience">Experience level</label><select id="experience"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select></div>
+    <div class="field"><label for="intro">Short introduction (do not include private contact details)</label><textarea id="intro" maxlength="500" placeholder="Tell us about your interests and performance skills."></textarea><small>Maximum 500 characters.</small></div>
+    <div class="field"><label>Parent/guardian review *</label><div class="checks"><label><input type="checkbox" id="guardian" required> I confirm my parent/guardian has reviewed this application and will manage any further contact.</label></div></div>
+    <p class="form-note">Please do not enter your home address, phone number, school, date of birth, passwords, identity documents or public video links here. Do not upload audition videos to this demo form. A parent/guardian should arrange any safe submission method separately.</p>
+    <button class="btn primary" type="submit">Prepare application summary</button>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+   </form>
+   <div id="result" hidden>
+    <h3>APPLICATION SUMMARY</h3><p class="form-note">Review this with your parent/guardian. Nothing has been submitted.</p>
+    <textarea id="summary" readonly style="width:100%;min-height:230px;background:#090b0f;color:white;border:1px solid #444b56;padding:12px"></textarea>
+    <button class="btn secondary" id="copy" type="button">Copy summary</button>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="safety">
+ <div class="wrap">
+  <div class="section-kicker">04 / Applicant safety</div><h2 class="section-title">SAFE. CLEAR.<br>RESPECTFUL.</h2>
+  <div class="cards">
+   <article class="card"><h3>NO AUDITION FEE</h3><p>AVX does not charge applicants to apply. Ignore anyone asking for money in exchange for selection.</p></article>
+   <article class="card"><h3>GUARDIAN INVOLVEMENT</h3><p>Every applicant aged 10–17 must have a parent or legal guardian review the process and manage communications.</p></article>
+   <article class="card"><h3>PRIVACY FIRST</h3><p>Do not share passwords, precise location, school details, identity documents or private contact information in public.</p></article>
+  </div>
+  <div class="notice">This website is a front-end demonstration. It has no database, inbox, file upload or submission service. The application summary stays on the applicant's device unless they choose to copy it. Do not advertise applications as officially open until a guardian-managed, privacy-safe review and contact process is in place.</div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><div><strong>AVX ENTERTAINMENT</strong><br>Independent online talent project</div><div>© 2026 AVX ENTERTAINMENT<br>Black • Chrome Silver</div></div></footer>
+<script>
+const nav=document.getElementById('nav');
+document.getElementById('menu').addEventListener('click',()=>nav.classList.toggle('open'));
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const form=document.getElementById('application'), result=document.getElementById('result'), statusBox=document.getElementById('status');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const talents=[...document.querySelectorAll('input[name="talent"]:checked')].map(x=>x.value);
+ if(!talents.length){statusBox.textContent='Please choose at least one performance category.';return;}
+ const type=document.querySelector('input[name="type"]:checked');
+ const lines=[
+ 'AVX ENTERTAINMENT — GLOBAL AUDITION 2026',
+ 'Stage/preferred name: '+document.getElementById('stage').value.trim(),
+ 'Age group: '+document.getElementById('age').value,
+ 'Country: '+document.getElementById('country').value.trim(),
+ 'Application type: '+type.value,
+ 'Performance category: '+talents.join(', '),
+ 'Experience: '+document.getElementById('experience').value,
+ 'Introduction: '+(document.getElementById('intro').value.trim()||'Not provided'),
+ 'Parent/guardian review: Confirmed'
+ ];
+ document.getElementById('summary').value=lines.join('\n');
+ result.hidden=false;statusBox.textContent='Summary prepared on this device. It has NOT been submitted.';
+ result.scrollIntoView({behavior:'smooth',block:'start'});
+});
+document.getElementById('copy').addEventListener('click',async()=>{
+ const t=document.getElementById('summary').value;
+ try{await navigator.clipboard.writeText(t);statusBox.textContent='Summary copied. Share it only with your parent/guardian.';}
+ catch(e){document.getElementById('summary').select();statusBox.textContent='Select and copy the summary manually.';}
+});
+</script>
+</body>
+</html>
